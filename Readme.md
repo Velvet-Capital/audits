@@ -18,7 +18,7 @@ DeFi Operating System for Seamless On-Chain Fund Creation
 - [PeckShield](https://github.com/Velvet-Capital/audits/blob/main/PeckShield-Audit-Report-VelvetV4-v1.0-3.pdf)
 
 ### TGE version
-- [Cantina](https://github.com/Velvet-Capital/audits/blob/main/report-cantinacode-velvet-0807-1.pdf)
+- [Cantina](https://github.com/Velvet-Capital/audits/blob/main/velvet_final.pdf)
 
 
 ### Velvet-core
